@@ -1,6 +1,6 @@
 # MCP Server Token Leaderboard
 
-_Generated: 2026-11-30T20:41:43.719Z · gateway v0.2.0_
+_Generated: 2026-12-07T21:15:56.520Z · gateway v0.2.0_
 
 **6** of 6 benchmarked servers started successfully, spending **4,798** tokens total on tool schemas.
 
